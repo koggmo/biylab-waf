@@ -1,0 +1,9 @@
+{
+  "ignorePatterns": [
+    {
+      "pattern": "^https://github.com/koggmo/biylab-"
+    }
+  ],
+  "retryOn429": true,
+  "aliveStatusCodes": [200, 206, 301, 302]
+}

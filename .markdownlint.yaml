@@ -1,0 +1,11 @@
+# MD013 - Line length
+MD013: false
+
+# MD033 - Inline HTML (needed for some GitHub markdown features)
+MD033: false
+
+# MD041 - First line should be a top-level heading
+MD041: false
+
+# MD060 - Table column style (compact style is widely used and acceptable)
+MD060: false
